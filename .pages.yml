@@ -1,0 +1,60 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+  - name: portfolio
+    label: My portfolio
+    type: file
+    path: portfolio.json
+    fields:
+      - { name: name, label: Full name, type: string, required: true }
+      - { name: role, label: Headline, type: string }
+      - { name: intro, label: Short introduction, type: text }
+      - { name: cover, label: Banner image, type: image, description: Choose a wide photo with the subject on the right. }
+      - name: projects
+        label: Selected projects
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - { name: title, label: Project title, type: string, required: true }
+          - { name: category, label: Category, type: string, description: Creates a filter button above the projects. }
+          - { name: image, label: Cover image, type: image }
+          - { name: summary, label: Short summary, type: text }
+          - { name: tools, label: Tools and skills, type: string, description: Separate items with commas. }
+          - { name: detail, label: What you did and what you learned, type: text }
+          - name: gallery
+            label: Additional photos or CAD screenshots
+            type: image
+            options:
+              multiple: true
+          - name: report
+            label: Project report or drawing
+            type: file
+            options:
+              extensions: [pdf]
+      - { name: bio, label: About me, type: text }
+      - { name: skills, label: Skills, type: string, description: Separate skills with commas. }
+      - name: resume
+        label: Résumé PDF
+        type: file
+        description: Upload a public copy without your home address.
+        options:
+          extensions: [pdf]
+      - name: sections
+        label: Extra sections
+        description: Add education, experience, awards or another topic.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - { name: title, label: Heading, type: string, required: true }
+          - { name: body, label: Description, type: text }
+          - { name: image, label: Optional image, type: image }
+      - { name: email, label: Public contact email, type: string }
+      - { name: linkedin, label: LinkedIn profile URL, type: string, description: Include https:// in your link. }
+      - { name: accent, label: Accent color, type: string, description: "Use a hex color such as #ff581c." }

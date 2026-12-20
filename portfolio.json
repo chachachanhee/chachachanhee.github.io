@@ -1,0 +1,45 @@
+{
+  "name": "Chanhee Son",
+  "role": "Mechanical Engineering Student",
+  "intro": "I study mechanical engineering at UMass Amherst, with a focus on aerospace, propulsion, and mechanical design.",
+  "bio": "I’m pursuing an Aerospace Certificate alongside my mechanical engineering degree at UMass Amherst. I’m especially interested in flight structures and propulsion. My favorite part of a project is taking a design off the screen and seeing how the pieces fit together.",
+  "skills": "SolidWorks, ANSYS, MATLAB, 3D printing",
+  "email": "",
+  "linkedin": "",
+  "resume": "",
+  "cover": "/uploads/sky.webp",
+  "accent": "#ff581c",
+  "projects": [
+    {
+      "title": "Miniature Jet Engine",
+      "category": "Propulsion",
+      "tools": "SolidWorks, Resin printing",
+      "summary": "I designed a miniature jet engine in SolidWorks and made a resin prototype to see how the assembly came together.",
+      "detail": "I modeled the components and brought them together in a full assembly. Printing a resin version gave me a way to examine the geometry before committing to metal parts.\n\nThe project is still in progress. I want to study airflow and heat transfer before ordering metal components. The resin model is a fit prototype and hasn’t been run as an engine.",
+      "image": "/uploads/project0.webp",
+      "gallery": [],
+      "report": ""
+    },
+    {
+      "title": "Pot Handle Stress Analysis",
+      "category": "Structures",
+      "tools": "ANSYS, MATLAB",
+      "summary": "I analyzed an aluminum pot handle under loads in three directions and compared its simulated deflection with a hand calculation.",
+      "detail": "Our team designed the handle in SolidWorks. I worked on the ANSYS analysis, modeling the handle in 6061 aluminum and refining the mesh near critical features.\n\nI exported the vertical displacement along the handle and plotted it in MATLAB. The design weighed 90.2 g against a 42.5 g target, leaving weight reduction as a clear priority for another iteration.",
+      "image": "/uploads/project1.webp",
+      "gallery": [],
+      "report": ""
+    },
+    {
+      "title": "Strain Gauge Rosettes",
+      "category": "Testing",
+      "tools": "Strain gauges, Excel",
+      "summary": "I used strain gauge measurements and Mohr’s circle to study how gauge orientation affects what we can learn from a tensile test.",
+      "detail": "I compared a horizontal and vertical gauge pair with a three-gauge rosette. The angled gauges provided the extra measurements needed to estimate in-plane shear strain.\n\nI plotted the strain states using Mohr’s circle and considered how grip alignment, gauge placement, and bridge balance could influence the comparison.",
+      "image": "/uploads/project2.webp",
+      "gallery": [],
+      "report": ""
+    }
+  ],
+  "sections": []
+}
